@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Name=TuxoMiner
+Name[hu]=TuxoMiner
+GenericName=Minefield Adventure
+GenericName[hu]=Aknamező-kaland
+Comment=Lead Tux the miner penguin through a minefield to the exit
+Comment[hu]=Vezesd ki Tuxot, a bányászpingvint az aknamezőn át a kijáratig
+Exec=tuxominer
+Icon=tuxominer
+Terminal=false
+Categories=Game;LogicGame;
+Keywords=minesweeper;mines;puzzle;logic;penguin;linux;
+Keywords[hu]=aknakereső;akna;logikai;pingvin;bánya;

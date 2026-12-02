@@ -1,0 +1,10 @@
+# The game bundles its own OFL font (Baloo 2); it is not packaged in Debian/Ubuntu.
+tuxominer: font-in-non-font-package [usr/share/tuxominer/tuxominer/assets/fonts/*]
+tuxominer: font-outside-font-dir [usr/share/tuxominer/tuxominer/assets/fonts/*]
+# The OFL licence text is kept next to the bundled font, as the OFL requires it to travel with the font.
+tuxominer: package-contains-documentation-outside-usr-share-doc [usr/share/tuxominer/tuxominer/assets/fonts/OFL.txt]
+# The real launcher is /usr/games/tuxominer; /usr/bin/tuxominer is only a compatibility symlink
+# so the command works even where /usr/games is not on PATH.
+tuxominer: package-section-games-but-has-usr-bin
+# Python package directory inside the private module dir (/usr/share/<pkg>/<pkg>/), the usual layout.
+tuxominer: repeated-path-segment tuxominer [usr/share/tuxominer/tuxominer/]

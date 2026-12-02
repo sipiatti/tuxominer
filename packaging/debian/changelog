@@ -1,0 +1,13 @@
+tuxominer (0.1.0) unstable; urgency=medium
+
+  * Initial release: penguin themed minefield adventure, a remake of
+    Mine Escape. Lead Tux from the bottom gallery to the exit using
+    minesweeper numbers; Expedition (8 levels) and Endless modes, Easy
+    (3 lives, time only scores) and Hard (1 life, countdown) levels,
+    removable flags, a 3x3 drop weight with preview, a digbot that digs
+    in any direction, a lantern hint that recharges, fair boards (safe
+    first step, logic-solvable generator), saved games, local high
+    scores and statistics, Hungarian and English user interface, sound
+    effects and music.
+
+ -- Siposs Attila <sipiatti@gmail.com>  Wed, 02 Dec 2026 12:00:00 +0100

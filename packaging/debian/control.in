@@ -1,0 +1,21 @@
+Package: tuxominer
+Version: @VERSION@
+Architecture: all
+Maintainer: @MAINTAINER@
+Installed-Size: @INSTALLED_SIZE@
+Depends: python3 (>= 3.10), python3-pygame (>= 2.1)
+Section: games
+Priority: optional
+Description: penguin-themed minefield adventure
+ TuxoMiner is a cheerful logic game: lead Tux the miner penguin from the
+ bottom gallery to the exit across a minefield. Every tile Tux steps on
+ shows how many mines touch it, just like minesweeper numbers. The first
+ step is always safe and the boards are generated so that they can be
+ solved by logic.
+ .
+ Tools help along the way: removable flags, a drop weight that crushes
+ a 3x3 area, a digbot that digs a straight tunnel, and a lantern that
+ lights up a safe tile and recharges as you explore. Play an eight level
+ Expedition or the Endless mine, on Easy (three lives) or Hard (one life
+ and a countdown). Features saved games, local high scores, statistics,
+ sound effects and music. The user interface is in Hungarian and English.

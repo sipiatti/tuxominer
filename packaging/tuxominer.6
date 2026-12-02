@@ -1,0 +1,83 @@
+.TH TUXOMINER 6 "2026-12-02" "tuxominer @VERSION@" "Games"
+.SH NAME
+tuxominer \- penguin-themed minefield adventure
+.SH SYNOPSIS
+.B tuxominer
+.RB [ \-\-fullscreen ]
+.RB [ \-\-mute ]
+.RB [ \-\-lang " " hu | en ]
+.RB [ \-\-version ]
+.RB [ \-h | \-\-help ]
+.SH DESCRIPTION
+.B tuxominer
+is a logic game on a 16 by 12 minefield. Tux starts in the bottom gallery
+and has to reach the exit on the top row. Every tile Tux steps on is
+revealed and shows how many mines touch it; standing on a 0 also reveals
+its eight neighbours (there is no chain reaction). Stepping on a mine
+costs a life and leaves a crater that blocks the tile. The first step is
+always safe, a mine\-free path to the exit always exists, and boards are
+generated so that they can be solved by logic.
+.PP
+Easy gives three lives and only scores time; Hard gives one life and a
+countdown per level. The Expedition has eight levels; the Endless mine
+goes on until the last life is lost.
+.SH OPTIONS
+.TP
+.B \-\-fullscreen
+Start in fullscreen mode.
+.TP
+.B \-\-mute
+Do not open the audio device (no music, no sound effects).
+.TP
+.BR \-\-lang " " hu | en
+User interface language (default: the saved setting, initially Hungarian).
+.TP
+.B \-\-version
+Print the version and exit.
+.TP
+.BR \-h ", " \-\-help
+Show a short help text and exit.
+.SH CONTROLS
+.TP
+.BR "Arrow keys" " or " "click on a neighbouring tile"
+move Tux
+.TP
+.B Click on a distant tile
+walk there over explored tiles
+.TP
+.BR "Right click" " or " "F + arrow"
+put a flag on a tile or remove it
+.TP
+.B D
+drop weight: aim with the arrow keys or the mouse, drop with Enter or a click
+.TP
+.B B
+digbot: choose a direction with an arrow key or a click
+.TP
+.B H
+lantern: reveal a safe tile next to the explored area
+.TP
+.B Esc
+cancel a tool, or open the pause menu
+.TP
+.B P
+pause menu
+.TP
+.BR M " / " S
+music / sound effects on/off
+.TP
+.B F11
+toggle fullscreen
+.SH FILES
+.TP
+.I ~/.local/share/tuxominer/progress.json
+settings, statistics, high scores and the game in progress (honours
+.BR XDG_DATA_HOME ).
+.SH ENVIRONMENT
+.TP
+.B TUXOMINER_DATA_DIR
+override the directory of
+.IR progress.json .
+.SH AUTHOR
+Siposs Attila <sipiatti@gmail.com>. Created with vibe coding, with the help of Grok Bot. Code under the MIT (Expat) license; artwork and audio
+CC0\-1.0; Baloo 2 font under the SIL Open Font License 1.1.

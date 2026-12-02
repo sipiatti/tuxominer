@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tuxominer"
+version = "0.1.0"
+description = "Vidám pingvines aknamező-kaland – a cheerful penguin minefield adventure"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "Siposs Attila", email = "sipiatti@gmail.com" }]
+maintainers = [{ name = "Siposs Attila", email = "sipiatti@gmail.com" }]
+keywords = ["game", "minesweeper", "puzzle", "maze", "mining", "penguin", "linux", "pygame"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: POSIX :: Linux",
+    "Topic :: Games/Entertainment",
+    "Natural Language :: Hungarian",
+    "Natural Language :: English",
+]
+# pygame 2.x (Debian/Ubuntu: python3-pygame) – pygame-ce works as well
+dependencies = ["pygame>=2.1"]
+
+[project.optional-dependencies]
+dev = ["cairosvg", "numpy"]
+
+[project.scripts]
+tuxominer = "tuxominer.app:main"
+
+[tool.setuptools]
+packages = ["tuxominer"]
+
+[tool.setuptools.package-data]
+tuxominer = ["assets/fonts/*", "assets/icons/*.png", "assets/penguins/*.png", "assets/svg/*.svg", "assets/tiles/*.png",
+             "assets/sounds/*.wav", "assets/music/*.ogg"]
